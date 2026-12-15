@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" class="govuk-template">
+<head>
+  <meta charset="utf-8">
+  <title>GOV.UK Design System on GitHub Pages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="stylesheet" href="node_modules/govuk-frontend/dist/govuk/govuk-frontend.min.css">
+</head>
+<body class="govuk-template__body">
+  <script>document.body.className += ' js-enabled';</script>
+
+  <div class="govuk-width-container">
+    <main class="govuk-main-wrapper" id="main-content">
+      <h1 class="govuk-heading-xl">Service name</h1>
+      <p class="govuk-body">This static site is built with GOV.UK Frontend and hosted on GitHub Pages.</p>
+      <a href="#main-content" role="button" draggable="false" class="govuk-button" data-module="govuk-button">
+        Continue
+      </a>
+    </main>
+  </div>
+
+  <script type="module">
+    import { initAll } from './node_modules/govuk-frontend/dist/govuk/govuk-frontend.min.js';
+    initAll();
+  </script>
+</body>
+</html>
