@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" class="govuk-template">
+  <head>
+    <meta charset="utf-8">
+    <title>GOV.UK Design System on GitHub Pages</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet" href="{{ '/stylesheets/govuk-frontend.min.css' | url }}">
+    <link rel="icon" href="/water-scales/assets/images/favicon.ico">
+  </head>
+  <body class="govuk-template__body">
+    <script>
+      document.body.className += ' js-enabled';
+    </script>
+    {% from "node_modules/govuk-frontend/dist/govuk/components/generic-header/macro.njk" import govukGenericHeader %}
+
+    {% set logoContent %}
+<svg width="32" height="32" viewBox="0 0 34 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <path d="M2 5 C5 2, 9 2, 14 5 C18 8, 22 8, 26 5 C28 3, 30 3, 32 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 12 C5 9, 9 9, 14 12 C18 15, 22 15, 26 12 C28 10, 30 10, 32 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 19 C5 16, 9 16, 14 19 C18 22, 22 22, 26 19 C28 17, 30 17, 32 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 26 C5 23, 9 23, 14 26 C18 29, 22 29, 26 26 C28 24, 30 24, 32 26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg> Scales of the water system
+    {% endset %}
+
+    {{ govukGenericHeader({
+  url: "/water-scales/",
+  logoHtml: logoContent
+}) }}
+
+{% from "node_modules/govuk-frontend/dist/govuk/components/service-navigation/macro.njk" import govukServiceNavigation %}
+
+{{ govukServiceNavigation({
+  navigation: [
+    {
+      href: "/water-scales/forge-lake",
+      text: "Forge Lake"
+    },
+    {
+      href: "/water-scales/river-tame",
+      text: "River Tame"
+    },
+    {
+      href: "/water-scales/river-trent",
+      text: "River Trent"
+    },
+    {
+      href: "/water-scales/humber-river-body",
+      text: "Humber river body",
+      active: true
+    }
+  ]
+}) }}
+
+    <div class="govuk-width-container">
+      <main class="govuk-main-wrapper" id="main-content">
+        <h1 class="govuk-heading-xl">Humber river body</h1>
+        <p class="govuk-body">The Humber is a large, muddy, macro-tidal estuary on England's east coast that drains roughly one-fifth of the country's land area into the North Sea. Formed at Trent Falls where the tidal Rivers Ouse and Trent meet, it runs about 38.5 miles to the North Sea between Spurn Head and Cleethorpes, dividing the East Riding of Yorkshire from Lincolnshire.</p>
+<p class="govuk-body">The river basin drains around 24,240–24,472 km², stretching from the Midlands and Peak District north to Yorkshire and east to the North Sea. Around 10.8–12 million people live across the basin, including over 400,000 in the floodplain.</p>
+  <p class="govuk-body">Protected as a Ramsar wetland and Special Area of Conservation/Special Protection Area, its mudflats, saltmarshes, sandbanks, and dunes support over 150,000–175,000 wintering waterbirds and a notable grey seal presence.</p>
+        <p class="govuk-body">The Sherwood sandstone group a triassic sandstone aquifer runs as a major north–south belt directly beneath the central and western Humber River Basin. It links to the Humber system through baseflow into tributaries of the Ouse and Trent, shared water-quality pressures, and deep eastward groundwater flow toward the estuary.</p>
+        
+        <p><img src="{{ '/assets/images/river-humber.png' | url }}" alt="Map showing Humber river body outlined in blue, within the catchment area." class="govuk-!-width-full">
+        </p>
+
+        <hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible" style="border-bottom:3px solid; color: #b1b4b6;">
+        <img src="{{ '/assets/images/triassic-sandstone-aquifer.png' | url }}" alt="A map showing theriassic sandstone aquifer in England" class="govuk-!-width-one-quarter govuk-!-display-inline govuk-!-margin-right-2" style="float:right; max-height: 200px; max-width: 200px;">
+        <span class="govuk-caption-l">Sherwood sandstone group</span>
+        <h2 class="govuk-heading-l">Triassic Sandstone Aquifer</h2>
+        <p class="govuk-body govuk-!-font-weight-bold">Key Facts</p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>UK's second most important groundwater resource after Chalk.</li>
+  <li>Formed during the Triassic Period, 200–250 million years ago, with porous rock storing and transporting groundwater.</li>
+  <li>Found across England, supplying drinking water, agriculture and industry.</li>
+        </ul>
+        <p class="govuk-body govuk-!-font-weight-bold">Current trends</p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Over-abstraction and climate change reduce groundwater levels and river flows.</li>
+ <li>Agricultural pollution and urbanisation threaten water quality and recharge.</li>
+ <li>Saline intrusion and persistent pollution threaten long-term water supplies.</li>
+        </ul>
+        <p class="govuk-body govuk-!-font-weight-bold">Ways those trends are being challenged</p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Abstraction licensing and monitoring protect groundwater levels and quality.</li>
+<li>Sustainable farming and source protection reduce pollution and safeguard recharge.</li>
+<li>Sustainable drainage and catchment management support natural recharge, ecosystems and water efficiency.</li>
+        </ul>
+      </main>
+    </div>
+
+    <script type="module">
+      import {initAll} from '/water-scales/javascripts/govuk-frontend.min.js';
+      initAll();
+    </script>
+  </body>
+</html>

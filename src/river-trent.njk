@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" class="govuk-template">
+  <head>
+    <meta charset="utf-8">
+    <title>GOV.UK Design System on GitHub Pages</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet" href="{{ '/stylesheets/govuk-frontend.min.css' | url }}">
+    <link rel="icon" href="/water-scales/assets/images/favicon.ico">
+  </head>
+  <body class="govuk-template__body">
+    <script>
+      document.body.className += ' js-enabled';
+    </script>
+    {% from "node_modules/govuk-frontend/dist/govuk/components/generic-header/macro.njk" import govukGenericHeader %}
+
+    {% set logoContent %}
+<svg width="32" height="32" viewBox="0 0 34 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <path d="M2 5 C5 2, 9 2, 14 5 C18 8, 22 8, 26 5 C28 3, 30 3, 32 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 12 C5 9, 9 9, 14 12 C18 15, 22 15, 26 12 C28 10, 30 10, 32 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 19 C5 16, 9 16, 14 19 C18 22, 22 22, 26 19 C28 17, 30 17, 32 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 26 C5 23, 9 23, 14 26 C18 29, 22 29, 26 26 C28 24, 30 24, 32 26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg> Scales of the water system
+    {% endset %}
+
+    {{ govukGenericHeader({
+  url: "#",
+  logoHtml: logoContent
+}) }}
+
+{% from "node_modules/govuk-frontend/dist/govuk/components/service-navigation/macro.njk" import govukServiceNavigation %}
+
+{{ govukServiceNavigation({
+  navigation: [
+    {
+      href: "/water-scales/forge-lake",
+      text: "Forge Lake"
+    },
+    {
+      href: "/water-scales/river-tame",
+      text: "River Tame"
+    },
+    {
+      href: "/water-scales/river-trent",
+      text: "River Trent",
+      active: true
+    },
+    {
+      href: "/water-scales/humber-river-body",
+      text: "Humber river body"
+    }
+  ]
+}) }}
+
+    <div class="govuk-width-container">
+      <main class="govuk-main-wrapper" id="main-content">
+        <h1 class="govuk-heading-xl">River Trent</h1>
+        <p class="govuk-body">The Trent, the third-longest river in the United Kingdom, has its source in Staffordshire, on the southern edge of Biddulph Moor. It drains the North Midlands, eventually flowing into the Humber Estuary. The river is known for dramatic flooding after storms and spring snowmelt, which in the past have often caused its course to change.</p>
+<p class="govuk-body">A distinctive feature of the catchment is the marked variation in the topography and character of the landscape, which varies from the upland moorland headwaters of the Dark Peak, where the highest point of the catchment is the 
+Kinder Scout plateau at 634 metres (2,080ft); through to the intensively farmed and drained flat fenland areas that exist alongside the lower tidal reaches, where ground levels can equal sea level. These lower reaches are protected from tidal flooding by a series of floodbanks and defences.</p>
+  <p class="govuk-body">Atlantic salmon are present in the River Trent and its tributaries, making a gradual comeback after decades of decline from Industrial Revolution weirs and pollution.</p>
+        <p><img src="{{ '/assets/images/river-trent.png' | url }}" alt="Map showing River Trent outlined in blue, within the catchment area." class="govuk-!-width-full">
+        </p>
+
+        <p class="govuk-body">The River Trent joins the River Ouse to form the Humber Estuary at Trent Falls</p>
+       <p class="govuk-body"> <a class="govuk-link" href="/water-scales/humber-river-body">
+         Humber river body
+        </a></p>
+
+        <hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible" style="border-bottom:3px solid; color: #b1b4b6;">
+        <img src="{{ '/assets/images/salmon.png' | url }}" alt="An atlantic salmon" class="govuk-!-width-one-quarter govuk-!-display-inline govuk-!-margin-right-2" style="float:right; max-height: 200px; max-width: 200px;">
+        <span class="govuk-caption-l">Salmo salar</span>
+        <h2 class="govuk-heading-l">Atlantic Salmon</h2>
+        <p class="govuk-body govuk-!-font-weight-bold">Key Facts</p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Salmon indicate how healthy and connected rivers, estuaries and seas are. </li>
+  <li>They need clean water, suitable flows, gravel beds and access to spawning grounds. </li>
+  <li>Most English salmon rivers risk missing conservation targets. Fewer adults return to spawn. </li>
+        </ul>
+        <p class="govuk-body govuk-!-font-weight-bold">Current trends</p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Barriers block migration. Water abstraction and altered flows shrink habitats. </li>
+  <li>Pollution, run-off and sediment damage spawning grounds. </li>
+  <li>Warming, drought, extreme weather and pressures at sea add risks during migration.</li>
+        </ul>
+        <p class="govuk-body govuk-!-font-weight-bold">Ways those trends are being challenged</p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Weir removal and fish passes reopen spawning grounds. </li>
+ <li>Gravel replenishment restores habitat. Trees, wetlands and peatlands slow run-off and help keep rivers cool. </li>
+ <li>Catchment partnerships tackle wastewater and farm run-off and coordinate recovery across the salmon life cycle. </li>
+        </ul>
+      </main>
+    </div>
+
+    <script type="module">
+      import {initAll} from '/water-scales/javascripts/govuk-frontend.min.js';
+      initAll();
+    </script>
+  </body>
+</html>
