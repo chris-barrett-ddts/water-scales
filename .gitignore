@@ -6,6 +6,7 @@
 node_modules
 npm-debug.log
 public/
+_site/
 sass-cache
 settings.json
 tmp-uploads

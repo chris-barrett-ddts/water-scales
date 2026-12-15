@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" class="govuk-template">
+  <head>
+    <meta charset="utf-8">
+    <title>GOV.UK Design System on GitHub Pages</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet" href="{{ '/stylesheets/govuk-frontend.min.css' | url }}">
+    <link rel="icon" href="/water-scales/assets/images/favicon.ico">
+  </head>
+  <body class="govuk-template__body">
+    <script>
+      document.body.className += ' js-enabled';
+    </script>
+    {% from "node_modules/govuk-frontend/dist/govuk/components/generic-header/macro.njk" import govukGenericHeader %}
+
+    {% set logoContent %}
+<svg width="32" height="32" viewBox="0 0 34 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <path d="M2 5 C5 2, 9 2, 14 5 C18 8, 22 8, 26 5 C28 3, 30 3, 32 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 12 C5 9, 9 9, 14 12 C18 15, 22 15, 26 12 C28 10, 30 10, 32 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 19 C5 16, 9 16, 14 19 C18 22, 22 22, 26 19 C28 17, 30 17, 32 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 26 C5 23, 9 23, 14 26 C18 29, 22 29, 26 26 C28 24, 30 24, 32 26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg> Scales of the water system
+    {% endset %}
+
+    {{ govukGenericHeader({
+  url: "#",
+  logoHtml: logoContent
+}) }}
+
+{% from "node_modules/govuk-frontend/dist/govuk/components/service-navigation/macro.njk" import govukServiceNavigation %}
+
+{{ govukServiceNavigation({
+  navigation: [
+    {
+      href: "/water-scales/forge-lake",
+      text: "Forge Lake"
+    },
+    {
+      href: "/water-scales/river-tame",
+      text: "River Tame",
+      active: true
+    },
+    {
+      href: "/water-scales/river-trent",
+      text: "River Trent"
+    },
+    {
+      href: "/water-scales/humber-river-body",
+      text: "Humber river body"
+    }
+  ]
+}) }}
+
+    <div class="govuk-width-container">
+      <main class="govuk-main-wrapper" id="main-content">
+        <h1 class="govuk-heading-xl">River Tame</h1>
+        <p class="govuk-body">A river in the West Midlands of England, and one of the principal tributaries of the River Trent. The Tame is about 59 miles long from the source at Oldbury to its confluence with the Trent near Alrewas, but the main river length of the entire catchment, i.e., the Tame and its main tributaries, is about 177 miles.
+It forms part of the Severn-trent flyway, a route used by migratory birds to cross Great Britain.</p>
+<p class="govuk-body">The catchment of the Tame covers an area of nearly 1500 km2 and contains a population of about 1.7 million people. Approximately 42% of the Tame basin is urbanised, making it the most heavily urbanised river basin in the United Kingdom.
+The traditional industries of Birmingham and the Black Country, based on coal, iron and steel, were heavily polluting, and the Tame is conducted through a series of purification lakes below Lea Marston in Warwickshire to remove pollutants, an arrangement unique in the UK. Kingfishers are regularly spotted along the river as water quality and riverside habitats continue to recover from past industrial pollution.</p>
+         <p><img src="{{ '/assets/images/river-tame.png' | url }}" alt="Map showing River Tame, outlined in blue, within the catchment area." class="govuk-!-width-full">
+        </p>
+
+        <p class="govuk-body">The River Tame flows into the River Trent near Alrewas in Staffordshire.</p>
+       <p class="govuk-body"> <a class="govuk-link" href="/water-scales/river-trent">
+          River Trent
+        </a></p>
+
+        <hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible" style="border-bottom:3px solid; color: #b1b4b6;">
+        <img src="{{ '/assets/images/kingfisher.png' | url }}" alt="A kingfisher" class="govuk-!-width-one-quarter govuk-!-display-inline govuk-!-margin-right-2" style="float:right; max-height: 200px; max-width: 200px;">
+        <span class="govuk-caption-l">Alcedo atthis</span>
+        <h2 class="govuk-heading-l">Kingfisher</h2>
+        <p class="govuk-body govuk-!-font-weight-bold">Key Facts</p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Kingfishers are widespread in English freshwaters. </li>
+          <li>They hunt small fish from perches over clear water and nest in steep, exposed banks. </li>
+          <li>The UK had an estimated 3,850 breeding pairs in 2016. Kingfishers are Green-listed. </li>
+        </ul>
+        <p class="govuk-body govuk-!-font-weight-bold">Current trends</p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>UK breeding numbers fell by about 7% from 1995 to 2024. </li>
+          <li>Severe winters limit access to fish. Pollution and river engineering reduce feeding and nesting habitat. </li>
+          <li>Climate change may worsen flooding, drought and temperature extremes. </li>
+        </ul>
+        <p class="govuk-body govuk-!-font-weight-bold">Ways those trends are being challenged</p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Cleaner water and natural flows support fish and improve hunting conditions. </li>
+          <li>Restoring wetlands and riverbanks provides feeding and nesting habitat. </li>
+          <li>Protecting steep banks preserves nest sites. Legal protection helps prevent disturbance. </li>
+        </ul>
+      </main>
+    </div>
+
+    <script type="module">
+      import {initAll} from '/water-scales/javascripts/govuk-frontend.min.js';
+      initAll();
+    </script>
+  </body>
+</html>
